@@ -28,4 +28,3 @@
     - (2 weeks) Basic event data entry (with support of TrackedEntityInstance and Enrollment)
     - (2 weeks) Pulling / Sending tracker data to server  
   - (4 weeks) Implementing basic program rules for data entry
-  - // TBD
