@@ -27,5 +27,5 @@
     - (2 weeks) List of program stages with related events
     - (2 weeks) Basic event data entry (with support of TrackedEntityInstance and Enrollment)
     - (2 weeks) Pulling / Sending tracker data to server  
-  - (2 weeks) Implementing basic program rules for data entry
+  - (4 weeks) Implementing basic program rules for data entry
   - // TBD
